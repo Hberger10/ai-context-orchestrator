@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node -e \"const p = require\\('c:/Users/Henrique/mcp_example/node_modules/axios/package.json'\\); console.log\\(JSON.stringify\\(p.exports, null, 2\\)\\)\" 2>&1)",
+      "PowerShell(cd \"c:\\\\Users\\\\Henrique\\\\mcp_example\"; Test-Path dist; if \\(Test-Path dist\\) { Get-ChildItem dist -Recurse -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName } })",
+      "PowerShell(node -e \"import\\('c:/Users/Henrique/mcp_example/node_modules/axios/index.js'\\).then\\(m => { console.log\\('default:', typeof m.default\\); console.log\\('get:', typeof m.default.get\\) }\\).catch\\(e => console.error\\(e\\)\\)\" 2>&1)"
+    ]
+  }
+}
